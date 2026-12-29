@@ -38,10 +38,7 @@
     "logo": "https://raw.githubusercontent.com/lunargalaxy2026-tiktok/Droid-Bazar/main/logos/Firmware-Changelog.png",
     "versiune": "1.1",
     "detalii": "Salvezi starea telefonului înainte de update, iar după update vezi ce s-a schimbat: versiunea Android, patch-ul de securitate, kernelul și aplicațiile adăugate, eliminate, actualizate sau dezactivate. Poți trimite raportul. Necesită Android 8 sau mai nou."
-  }
-]
-{
-    ,
+  },
   {
     "nume": "ANGRY PHONES",
     "descriere": "Joc cu praștie",
@@ -49,4 +46,5 @@
     "logo": "https://raw.githubusercontent.com/lunargalaxy2026-tiktok/Droid-Bazar/main/logos/Angry-Phones.png",
     "versiune": "1.1",
     "detalii": "Trage telefoanele în praștie și dărâmă turnurile de viruși și reclame. 100 de niveluri, boss verde, telefoane cu puteri diferite, română și engleză. Necesită Android 7 sau mai nou."
-}
+  }
+]
