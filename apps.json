@@ -2,21 +2,41 @@
   {
     "nume": "Flappy-phone",
     "descriere": "Joc",
-    "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/Flappy-phone.apk"
+    "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/Flappy-phone.apk",
+    "logo": "https://raw.githubusercontent.com/lunargalaxy2026-tiktok/Droid-Bazar/main/logos/Flappy-phone.png",
+    "versiune": "1.0",
+    "detalii": "Zbor de Telefon: un joc simplu de tip Flappy, în care îți ferești personajul de obstacole. Necesită Android 7 sau mai nou."
   },
   {
     "nume": "Flappy-phone (Android 2)",
     "descriere": "Joc pentru telefoane vechi",
-    "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/Flappy-phone-android-2.apk"
+    "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/Flappy-phone-android-2.apk",
+    "logo": "https://raw.githubusercontent.com/lunargalaxy2026-tiktok/Droid-Bazar/main/logos/Flappy-phone-Android-2.png",
+    "versiune": "1.1",
+    "detalii": "Varianta jocului Zbor de Telefon pentru telefoane vechi, de la Android 2.1 în sus."
   },
   {
     "nume": "PerfShizuku",
     "descriere": "Aplicație cu Shizuku",
-    "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/PerfShizuku.3.apk"
+    "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/PerfShizuku.3.apk",
+    "logo": "https://raw.githubusercontent.com/lunargalaxy2026-tiktok/Droid-Bazar/main/logos/PerfShizuku.png",
+    "versiune": "2.1",
+    "detalii": "Unealtă pentru reglarea performanței: rata de reîmprospătare a ecranului, frecvențele procesorului, plăcii grafice și memoriei și informații despre baterie. Folosește Shizuku; unele funcții cer root. Atenție: modificarea frecvențelor poate încălzi telefonul sau îl poate face instabil. Necesită Android 8 sau mai nou."
   },
   {
     "nume": "MonitorPerf",
     "descriere": "Monitorizare performanță",
-    "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/MonitorPerf.3.apk"
+    "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/MonitorPerf.3.apk",
+    "logo": "https://raw.githubusercontent.com/lunargalaxy2026-tiktok/Droid-Bazar/main/logos/MonitorPerf.png",
+    "versiune": "1.2",
+    "detalii": "Monitor afișat peste alte aplicații: FPS, procesor, placă grafică, temperaturi, baterie și RAM. Pentru FPS și unele valori ai nevoie de Shizuku pornit. Necesită Android 8 sau mai nou."
+  },
+  {
+    "nume": "Firmware Changelog",
+    "descriere": "Vezi ce s-a schimbat după update",
+    "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/FirmwareChangelog.apk",
+    "logo": "https://raw.githubusercontent.com/lunargalaxy2026-tiktok/Droid-Bazar/main/logos/Firmware-Changelog.png",
+    "versiune": "1.1",
+    "detalii": "Salvezi starea telefonului înainte de update, iar după update vezi ce s-a schimbat: versiunea Android, patch-ul de securitate, kernelul și aplicațiile adăugate, eliminate, actualizate sau dezactivate. Poți trimite raportul. Necesită Android 8 sau mai nou."
   }
 ]
