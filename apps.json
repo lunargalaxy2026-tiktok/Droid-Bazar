@@ -40,3 +40,16 @@
     "detalii": "Salvezi starea telefonului înainte de update, iar după update vezi ce s-a schimbat: versiunea Android, patch-ul de securitate, kernelul și aplicațiile adăugate, eliminate, actualizate sau dezactivate. Poți trimite raportul. Necesită Android 8 sau mai nou."
   }
 ]
+{
+  "apps": [
+    {
+      "name": "ANGRY PHONES",
+      "package": "ro.ap.game",
+      "version": "1.1",
+      "category": "Jocuri",
+      "description": "Telefoanele s-au supărat! 📱💥 Trage-le în praștie și dărâmă turnurile de viruși și reclame.\n\nAlege între A06, A14, A16, A25, A35 și A55, fiecare cu puterea lui. Atinge ecranul în timpul zborului ca să o folosești.\n\n🎯 100 de niveluri\n👾 Boss verde la fiecare 10 niveluri\n🔊 Efecte sonore amuzante\n🌅 Peisaje de zi, apus și noapte\n🌍 Română și engleză\n\nPoți ajunge la bossul suprem?",
+      "icon": "https://raw.githubusercontent.com/UTILIZATOR/angry-phones/main/icon.png",
+      "apk": "https://raw.githubusercontent.com/UTILIZATOR/angry-phones/main/angry-phones.apk"
+    }
+  ]
+}
