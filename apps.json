@@ -1,5 +1,22 @@
 [
-  {"nume": "Flappy-phone", "descriere": "Joc", "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/Flappy-phone.apk"},
-  {"nume": "Flappy-phone (Android 2)", "descriere": "Joc pentru telefoane vechi", "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/Flappy-phone-android-2.apk"},
-  {"nume": "PerfShizuku", "descriere": "Aplicație cu Shizuku", "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/PerfShizuku.3.apk"}
+  {
+    "nume": "Flappy-phone",
+    "descriere": "Joc",
+    "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/Flappy-phone.apk"
+  },
+  {
+    "nume": "Flappy-phone (Android 2)",
+    "descriere": "Joc pentru telefoane vechi",
+    "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/Flappy-phone-android-2.apk"
+  },
+  {
+    "nume": "PerfShizuku",
+    "descriere": "Aplicație cu Shizuku",
+    "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/PerfShizuku.3.apk"
+  },
+  {
+    "nume": "MonitorPerf",
+    "descriere": "Monitorizare performanță",
+    "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/MonitorPerf.3.apk"
+  }
 ]
