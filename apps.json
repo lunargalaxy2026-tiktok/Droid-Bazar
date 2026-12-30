@@ -48,8 +48,11 @@
     "detalii": "Trage telefoanele în praștie și dărâmă turnurile de viruși și reclame. 100 de niveluri, boss verde, telefoane cu puteri diferite, română și engleză. Necesită Android 7 sau mai nou."
   }
 ]
+,
 {
   "nume": "Zoom 200x",
   "descriere": "Aplicație Android pentru zoom",
-  "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/Zoom200x-v1.apk"
+  "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/Zoom200x-v1.apk",
+  "versiune": "1.0",
+  "detalii": "Aplicație pentru mărirea imaginii cu ajutorul camerei telefonului. Permite apropierea obiectelor îndepărtate folosind funcția de zoom. Necesită Android 7 sau mai nou."
 }
