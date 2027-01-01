@@ -56,4 +56,10 @@
     "detalii": "Aplicație pentru mărirea imaginii cu ajutorul camerei telefonului. Permite apropierea obiectelor îndepărtate folosind funcția de zoom."
   }
 ]
-
+ {
+  "nume": "Benchmark V4",
+  "descriere": "Test de performanță Android",
+  "apk": "https://github.com/lunargalaxy2026-tiktok/Droid-Bazar/releases/download/V1.0/benchmark-v4.apk",
+  "versiune": "4.0",
+  "detalii": "Aplicație pentru testarea performanței telefonului Android. Evaluează capacitatea dispozitivului prin teste de benchmark și ajută la compararea rezultatelor."
+}
